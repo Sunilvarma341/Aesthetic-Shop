@@ -1,0 +1,98 @@
+[
+  {
+    "id": "1",
+    "name": "Wireless Headphones",
+    "description": "Premium wireless headphones with noise cancellation, 30-hour battery life, and crystal-clear sound quality. Perfect for music lovers and professionals.",
+    "price": 149.99,
+    "original_price": 199.99,
+    "image_url": "assets/images/headphones.jpg",
+    "category": "Electronics",
+    "rating": 4.8,
+    "review_count": 324,
+    "stock": 50
+  },
+  {
+    "id": "2",
+    "name": "Premium Smartwatch",
+    "description": "Advanced smartwatch with fitness tracking, heart rate monitor, sleep tracking, and 7-day battery life. Compatible with iOS and Android.",
+    "price": 249.99,
+    "original_price": 349.99,
+    "image_url": "assets/images/smartwatch.jpg",
+    "category": "Electronics",
+    "rating": 4.6,
+    "review_count": 278,
+    "stock": 35
+  },
+  {
+    "id": "3",
+    "name": "Designer Sunglasses",
+    "description": "Stylish UV-protected sunglasses with polarized lenses. Perfect for outdoor activities and everyday wear.",
+    "price": 79.99,
+    "original_price": 129.99,
+    "image_url": "assets/images/sunglasses.jpg",
+    "category": "Fashion",
+    "rating": 4.4,
+    "review_count": 156,
+    "stock": 75
+  },
+  {
+    "id": "4",
+    "name": "Leather Crossbody Bag",
+    "description": "Genuine leather crossbody bag with adjustable strap. Spacious compartments for everyday essentials. Available in multiple colors.",
+    "price": 99.99,
+    "original_price": 149.99,
+    "image_url": "assets/images/bag.jpg",
+    "category": "Fashion",
+    "rating": 4.7,
+    "review_count": 412,
+    "stock": 60
+  },
+  {
+    "id": "5",
+    "name": "Portable Power Bank",
+    "description": "20000mAh fast-charging power bank with dual USB ports. Charge two devices simultaneously. Compact and lightweight design.",
+    "price": 39.99,
+    "original_price": 59.99,
+    "image_url": "assets/images/powerbank.jpg",
+    "category": "Electronics",
+    "rating": 4.5,
+    "review_count": 523,
+    "stock": 120
+  },
+  {
+    "id": "6",
+    "name": "Elegant Watch",
+    "description": "Classic analog watch with stainless steel case and leather strap. Water-resistant and perfect for formal occasions.",
+    "price": 89.99,
+    "original_price": null,
+    "image_url": "assets/images/watch.jpg",
+    "category": "Fashion",
+    "rating": 4.3,
+    "review_count": 189,
+    "stock": 45
+  },
+  {
+    "id": "7",
+    "name": "Bluetooth Speaker",
+    "description": "Portable Bluetooth speaker with 360-degree sound, waterproof design, and 12-hour battery life. Great for parties and outdoor activities.",
+    "price": 59.99,
+    "original_price": 89.99,
+    "image_url": "assets/images/speaker.jpg",
+    "category": "Electronics",
+    "rating": 4.6,
+    "review_count": 345,
+    "stock": 80
+  },
+  {
+    "id": "8",
+    "name": "Premium Backpack",
+    "description": "Durable travel backpack with multiple compartments, USB charging port, and ergonomic design. Perfect for work and travel.",
+    "price": 119.99,
+    "original_price": 179.99,
+    "image_url": "assets/images/backpack.jpg",
+    "category": "Fashion",
+    "rating": 4.8,
+    "review_count": 267,
+    "stock": 55
+  }
+]
